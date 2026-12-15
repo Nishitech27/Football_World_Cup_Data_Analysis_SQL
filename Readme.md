@@ -146,7 +146,7 @@ Football-World-Cup-Tournament-Analytics/
 - 🏅 Identified top-performing players based on market value, playing time, and match events.
 - 📈 Developed analytical reports using advanced SQL techniques.
 
-📌 **For detailed findings and analytical results, refer to the [Insights Report](insights.md).**
+📌 **For detailed findings and analytical results, refer to the Insights Report.**
 
 ---
 
